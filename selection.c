@@ -1,4 +1,5 @@
 #include <stdlib.h>
+#include "selection.h"
 
 void selection_sort(int *arr, size_t size)
 {	
