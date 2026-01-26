@@ -1,6 +1,4 @@
-#include <stdlib.h>
-#include <stdbool.h>
-#include "array_funcs.h"
+#include "bubble.h"
 
 void bubble_sort(int *nums, size_t size) {
 	if (size <= 1) {
@@ -8,7 +6,7 @@ void bubble_sort(int *nums, size_t size) {
 	}
 
 	while (!check(nums, size)) {
-		for (int i = 1; i < size; i++) {
+		for (size_t i = 1; i < size; i++) {
 			if (nums[i - 1] > nums[i]) {
 				int temp = nums[i];
 				nums[i] = nums[i - 1];

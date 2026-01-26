@@ -1,7 +1,4 @@
-#include <stdio.h>
-#include <stdlib.h>
-#include <stdbool.h>
-#include <time.h>
+#include "array_funcs.h"
 
 void get_arr(int *arr, size_t size, int r1, int r2)
 {

@@ -2,12 +2,12 @@
 #include <stdlib.h>
 #include <string.h>
 #include <time.h>
-#include "array_funcs.h"
 
-#include "bubble.h"
-#include "selection.h"
-#include "insertion.h"
-#include "merge.h"
+#include "array_funcs.h"
+#include "algs/bubble.h"
+#include "algs/selection.h"
+#include "algs/insertion.h"
+#include "algs/merge.h"
 
 #define SIZE 100000
 
@@ -41,7 +41,6 @@ int main()
 	printf("Time taken for selection sort: %f\n", selection_time);
 	printf("Time taken for insertion sort: %f\n", insertion_time);
 	printf("Time taken for merge sort: %f\n", merge_time);
-
 
 	return 0;
 }

@@ -1,5 +1,3 @@
-#include <stdlib.h>
-
 #include "merge.h"
 
 #define MIN(a, b) ((a) < (b) ? (a) : (b))
@@ -24,6 +22,21 @@ void merge_sort_r(int *arr, size_t left, size_t right)
 		merge(arr, left, mid, right);
 	}
 }
+// {8, 11, 2, 6, 5, 7, 40}
+//
+// {8, 11, 2, 6}{5, 7, 40}
+//
+// {8, 11}{2, 6}{5, 7}{40}
+//
+// {8}{11}{2}{6}{5}{7}{40}
+// 
+// MERGING
+//
+// {8, 11}{2, 6}{5, 7}{40}
+//
+// {2, 6, 8, 11}{5, 7, 40}
+//
+// {2, 5, 6, 7, 8, 11, 40}
 
 // merges [left..mid] and [mid+1..right]
 void merge(int *arr, size_t left, size_t mid, size_t right)
